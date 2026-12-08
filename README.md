@@ -40,7 +40,7 @@ $$x = \frac{u + \tfrac12 - c_x}{f}\,d, \qquad y = -\frac{v + \tfrac12 - c_y}{f}\
 
 and then world coordinates via the camera pose, $p_w = p_{cam} + R_{cam}\,[x, y, z]^\top$. The tests check that projecting and back-projecting round-trips to 1e-9.
 
-**2. Finding the cubes.** Convert RGB to HSV and threshold the hue around each cube color, with saturation and brightness floors so the dark floor and the grey mat never sneak in. Then label 8-connected blobs (plain BFS, written by hand).
+**2. Finding the cubes.** Convert RGB to HSV and threshold the hue around each cube color, with saturation and brightness floors so the dark floor and the grey mat never sneak in. Then label 8-connected blobs (plain BFS, written by hand)
 
 Fun bug: the top face of the yellow cube is so brightly lit that its brightness clips at 100%, and clipped yellow drifts toward 60 deg of hue. With a tight threshold the robot saw only the sides of yellow cubes and was 14 mm off. Moving the yellow hue window took that error down to 0.3 mm.
 

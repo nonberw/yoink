@@ -6,7 +6,7 @@
 [![MuJoCo](https://img.shields.io/badge/physics-MuJoCo-0b7285.svg)](https://mujoco.org)
 
 > A robot that looks at a messy table, finds every cube, and yoinks it into the bin of its color.
-> Vision from scratch, grasping with real friction physics, zero machine-learning magic. Just geometry doing numbers
+> Vision from scratch, grasping with real friction physics, zero machine-learning magic. Just geometry doing numbers.
 
 ![demo](assets/demo.gif)
 

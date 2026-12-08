@@ -30,7 +30,7 @@
  bin of its color <── open <── carry <── lift <── squeeze <── descend <── approach <────────┘
 ```
 
-The robot parks out of the camera's way, takes a picture, picks the closest cube, sorts it, and looks again. Looking again after every pick is the cheap way to be robust: if a cube got nudged, the next picture already knows.
+The robot parks out of the camera's way, takes a picture, picks the closest cube, sorts it, and looks again. Looking again after every pick is the cheap way to be robust: if a cube got nudged, the next picture already knows
 
 ## How it works
 

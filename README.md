@@ -17,7 +17,7 @@
 ## TL;DR
 
 - **Perception from scratch**: HSV color masks, connected components, RGB-D back-projection to 3D and a minimum-area-rectangle fit for position and yaw. No OpenCV, no neural nets.
-- **0.2 mm average position error** and **0 missed cubes** out of 200 on random tables.
+- **0.2 mm average position error** and **0 missed cubes** out of 200 on random tables
 - **Real grasping**: a two-finger gripper with slide joints squeezes the cube, and MuJoCo friction does the rest.
 - **810 out of 810 cubes sorted** over 200 held-out episodes, every one on the first grab.
 - Built on top of [ARMageddon](https://github.com/nonberw/armageddon), my from-scratch IK library. Project 2 of the series.

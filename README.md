@@ -20,7 +20,7 @@
 - **0.2 mm average position error** and **0 missed cubes** out of 200 on random tables
 - **Real grasping**: a two-finger gripper with slide joints squeezes the cube, and MuJoCo friction does the rest.
 - **810 out of 810 cubes sorted** over 200 held-out episodes, every one on the first grab.
-- Built on top of [ARMageddon](https://github.com/nonberw/armageddon), my from-scratch IK library. Project 2 of the series
+- Built on top of [ARMageddon](https://github.com/nonberw/armageddon), my from-scratch IK library. Project 2 of the series.
 
 ## The pipeline
 

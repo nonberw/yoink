@@ -9,7 +9,7 @@
 > Vision from scratch, grasping with real friction physics, zero machine-learning magic. Just geometry doing numbers
    
 ![demo](assets/demo.gif)
-
+ 
 *Top right is what the robot actually sees: its RGB-D camera, with the cubes it detected boxed and their estimated rotation. Sped up 3x. Every cube is held by two fingers and friction. No teleporting, no welding the cube to the gripper, no cap.*
  
 ---

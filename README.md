@@ -14,7 +14,7 @@
  
 --- 
    
-## TL;DR 
+## TL;DR  
 
 - **Perception from scratch**: HSV color masks, connected components, RGB-D back-projection to 3D and a minimum-area-rectangle fit for position and yaw. No OpenCV, no neural nets.
 - **0.2 mm average position error** and **0 missed cubes** out of 200 on random tables
